@@ -126,7 +126,7 @@ function Field({
         value={value}
         placeholder={placeholder}
         onChange={(e) => onChange(e.target.value)}
-        className="w-full rounded-xl border bg-[#0A1628] px-4 py-3 text-white outline-none transition-all placeholder:text-[#90CAF9]/40 focus:border-[#00E5FF] focus:shadow-[0_0_20px_rgba(0,229,255,0.4)]"
+        className="w-full rounded-xl border bg-[#0A1628] px-4 py-3 min-h-[48px] text-base text-white outline-none transition-all placeholder:text-[#90CAF9]/40 focus:border-[#00E5FF] focus:shadow-[0_0_20px_rgba(0,229,255,0.4)]"
         style={{ borderColor: "rgba(144,202,249,0.25)" }}
       />
     </label>
