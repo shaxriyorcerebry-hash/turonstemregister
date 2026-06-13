@@ -36,7 +36,7 @@ export function PracticalWorks() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.7 }}
-          className="glow-text mb-14 text-center text-4xl md:text-6xl font-black text-[#00E5FF]"
+          className="glow-text mb-10 sm:mb-14 text-center text-3xl sm:text-4xl md:text-6xl font-black text-[#00E5FF]"
           style={{ color: "#00E5FF" }}
         >
           Amaliy Loyihalar
