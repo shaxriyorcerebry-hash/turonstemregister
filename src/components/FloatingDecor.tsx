@@ -81,12 +81,6 @@ export function Starfield() {
       opacity: 0.3 + rand(i + 5) * 0.6,
     }));
   }, [count]);
-      delay: rand(i + 2) * 20,
-      dur: 18 + rand(i + 3) * 22,
-      size: 1 + rand(i + 4) * 2,
-      opacity: 0.3 + rand(i + 5) * 0.6,
-    }));
-  }, []);
   return (
     <div className="pointer-events-none fixed inset-0 z-0 overflow-hidden" aria-hidden>
       {stars.map((s, i) => (
