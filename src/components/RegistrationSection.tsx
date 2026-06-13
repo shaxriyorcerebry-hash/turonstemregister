@@ -18,7 +18,7 @@ export function RegistrationSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.7 }}
-          className="glow-text text-4xl md:text-6xl font-black"
+          className="glow-text text-3xl sm:text-4xl md:text-6xl font-black"
           style={{ color: "#00E5FF" }}
         >
           STEM Fair'ga Ro'yxatdan O'ting
