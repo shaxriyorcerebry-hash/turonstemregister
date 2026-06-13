@@ -1,29 +1,39 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { FloatingDecor, Starfield } from "@/components/FloatingDecor";
+import { StemHero } from "@/components/StemHero";
+import { PracticalWorks } from "@/components/PracticalWorks";
+import { RegistrationSection } from "@/components/RegistrationSection";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Your App" },
-      { name: "description", content: "Replace this with a one-sentence description of your app." },
-      { property: "og:title", content: "Your App" },
-      { property: "og:description", content: "Replace this with a one-sentence description of your app." },
+      { title: "STEM Maktabi — Kelajak ilmiy ta'limi" },
+      {
+        name: "description",
+        content:
+          "Farzandingizni kelajakka tayyorlang: fan, texnologiya, muhandislik va matematika. STEM Fair'ga ro'yxatdan o'ting.",
+      },
+      { property: "og:title", content: "STEM Maktabi — Kelajak ilmiy ta'limi" },
+      {
+        property: "og:description",
+        content:
+          "Iqtidorli o'quvchilar uchun STEM ta'lim platformasi. Amaliy loyihalar, olimpiadalar va innovatsiyalar.",
+      },
     ],
   }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
+    <main className="relative min-h-screen overflow-hidden bg-[#0A1628] text-white">
+      <Starfield />
+      <FloatingDecor />
+      <div className="relative z-10">
+        <StemHero />
+        <PracticalWorks />
+        <RegistrationSection />
+      </div>
+    </main>
   );
 }
