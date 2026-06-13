@@ -38,7 +38,7 @@ export function RegistrationSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.7, delay: 0.2 }}
-          className="mt-12 rounded-3xl border-2 p-8 md:p-10 text-left"
+          className="mt-8 sm:mt-12 rounded-2xl sm:rounded-3xl border-2 p-5 sm:p-8 md:p-10 text-left"
           style={{
             borderColor: "rgba(0,229,255,0.45)",
             background: "linear-gradient(160deg, rgba(13,31,60,0.95), rgba(19,40,71,0.95))",
