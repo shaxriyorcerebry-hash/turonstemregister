@@ -3,6 +3,7 @@ import { FloatingDecor, Starfield } from "@/components/FloatingDecor";
 import { StemHero } from "@/components/StemHero";
 import { PracticalWorks } from "@/components/PracticalWorks";
 import { RegistrationSection } from "@/components/RegistrationSection";
+import { SiteHeader } from "@/components/SiteHeader";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -27,6 +28,7 @@ export const Route = createFileRoute("/")({
 function Index() {
   return (
     <main className="relative min-h-screen overflow-hidden bg-[#0A1628] text-white">
+      <SiteHeader />
       <Starfield />
       <FloatingDecor />
       <div className="relative z-10">
