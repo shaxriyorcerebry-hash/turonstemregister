@@ -29,7 +29,7 @@ function Column({ side, seed }: { side: "left" | "right"; seed: number }) {
   const items = useMemo(() => build(seed), [seed]);
   return (
     <div
-      className="pointer-events-none absolute top-0 bottom-0 z-0 w-[7rem] sm:w-[9rem] md:w-[11rem] overflow-hidden"
+      className="pointer-events-none absolute top-0 bottom-0 z-0 w-[7rem] sm:w-[9rem] md:w-[11rem] overflow-hidden hidden md:block"
       style={{ [side]: 0 } as React.CSSProperties}
       aria-hidden
     >
