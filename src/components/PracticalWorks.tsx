@@ -29,14 +29,14 @@ const cards = [
 
 export function PracticalWorks() {
   return (
-    <section className="relative z-10 px-6 py-24">
+    <section className="relative z-10 px-4 sm:px-6 py-16 sm:py-24">
       <div className="mx-auto max-w-6xl">
         <motion.h2
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.7 }}
-          className="glow-text mb-14 text-center text-4xl md:text-6xl font-black text-[#00E5FF]"
+          className="glow-text mb-10 sm:mb-14 text-center text-3xl sm:text-4xl md:text-6xl font-black text-[#00E5FF]"
           style={{ color: "#00E5FF" }}
         >
           Amaliy Loyihalar

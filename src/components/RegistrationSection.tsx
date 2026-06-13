@@ -11,14 +11,14 @@ export function RegistrationSection() {
   };
 
   return (
-    <section id="register" className="relative z-10 px-6 py-24">
+    <section id="register" className="relative z-10 px-4 sm:px-6 py-16 sm:py-24">
       <div className="mx-auto max-w-3xl text-center">
         <motion.h2
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.7 }}
-          className="glow-text text-4xl md:text-6xl font-black"
+          className="glow-text text-3xl sm:text-4xl md:text-6xl font-black"
           style={{ color: "#00E5FF" }}
         >
           STEM Fair'ga Ro'yxatdan O'ting
@@ -38,7 +38,7 @@ export function RegistrationSection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
           transition={{ duration: 0.7, delay: 0.2 }}
-          className="mt-12 rounded-3xl border-2 p-8 md:p-10 text-left"
+          className="mt-8 sm:mt-12 rounded-2xl sm:rounded-3xl border-2 p-5 sm:p-8 md:p-10 text-left"
           style={{
             borderColor: "rgba(0,229,255,0.45)",
             background: "linear-gradient(160deg, rgba(13,31,60,0.95), rgba(19,40,71,0.95))",
@@ -90,7 +90,7 @@ export function RegistrationSection() {
                 />
                 <button
                   type="submit"
-                  className="btn-glow mt-2 w-full rounded-full py-4 text-lg font-bold text-[#0A1628] transition-transform hover:scale-[1.02]"
+                  className="btn-glow mt-2 w-full rounded-full py-4 min-h-[52px] text-base sm:text-lg font-bold text-[#0A1628] transition-transform hover:scale-[1.02] active:scale-[0.98]"
                   style={{ background: "linear-gradient(135deg, #00E5FF, #90CAF9)" }}
                 >
                   Ro'yxatdan O'tish →
@@ -126,7 +126,7 @@ function Field({
         value={value}
         placeholder={placeholder}
         onChange={(e) => onChange(e.target.value)}
-        className="w-full rounded-xl border bg-[#0A1628] px-4 py-3 text-white outline-none transition-all placeholder:text-[#90CAF9]/40 focus:border-[#00E5FF] focus:shadow-[0_0_20px_rgba(0,229,255,0.4)]"
+        className="w-full rounded-xl border bg-[#0A1628] px-4 py-3 min-h-[48px] text-base text-white outline-none transition-all placeholder:text-[#90CAF9]/40 focus:border-[#00E5FF] focus:shadow-[0_0_20px_rgba(0,229,255,0.4)]"
         style={{ borderColor: "rgba(144,202,249,0.25)" }}
       />
     </label>

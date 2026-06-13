@@ -1,4 +1,5 @@
 import { useMemo } from "react";
+import { useIsMobile } from "@/hooks/use-mobile";
 
 const SYMBOLS = [
   "∑", "π", "∫", "∆", "Σ", "√", "θ", "λ", "∞", "φ",
@@ -29,7 +30,7 @@ function Column({ side, seed }: { side: "left" | "right"; seed: number }) {
   const items = useMemo(() => build(seed), [seed]);
   return (
     <div
-      className="pointer-events-none absolute top-0 bottom-0 z-0 w-[7rem] sm:w-[9rem] md:w-[11rem] overflow-hidden"
+      className="pointer-events-none absolute top-0 bottom-0 z-0 w-[7rem] sm:w-[9rem] md:w-[11rem] overflow-hidden hidden md:block"
       style={{ [side]: 0 } as React.CSSProperties}
       aria-hidden
     >
@@ -65,19 +66,21 @@ export function FloatingDecor() {
 }
 
 export function Starfield() {
+  const isMobile = useIsMobile();
+  const count = isMobile ? 25 : 80;
   const stars = useMemo(() => {
     const rand = (i: number) => {
       const x = Math.sin(i * 12.9898) * 43758.5453;
       return x - Math.floor(x);
     };
-    return Array.from({ length: 80 }, (_, i) => ({
+    return Array.from({ length: count }, (_, i) => ({
       left: rand(i + 1) * 100,
       delay: rand(i + 2) * 20,
       dur: 18 + rand(i + 3) * 22,
       size: 1 + rand(i + 4) * 2,
       opacity: 0.3 + rand(i + 5) * 0.6,
     }));
-  }, []);
+  }, [count]);
   return (
     <div className="pointer-events-none fixed inset-0 z-0 overflow-hidden" aria-hidden>
       {stars.map((s, i) => (
