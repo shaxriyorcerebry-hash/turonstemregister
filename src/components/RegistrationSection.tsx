@@ -90,7 +90,7 @@ export function RegistrationSection() {
                 />
                 <button
                   type="submit"
-                  className="btn-glow mt-2 w-full rounded-full py-4 text-lg font-bold text-[#0A1628] transition-transform hover:scale-[1.02]"
+                  className="btn-glow mt-2 w-full rounded-full py-4 min-h-[52px] text-base sm:text-lg font-bold text-[#0A1628] transition-transform hover:scale-[1.02] active:scale-[0.98]"
                   style={{ background: "linear-gradient(135deg, #00E5FF, #90CAF9)" }}
                 >
                   Ro'yxatdan O'tish →
