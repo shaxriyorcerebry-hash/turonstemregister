@@ -45,38 +45,38 @@ export function PracticalWorks() {
           Amaliy Loyihalar
         </motion.h2>
 
-        <div className="grid grid-cols-1 gap-6 sm:gap-8 md:grid-cols-2">
+        <div className="grid grid-cols-2 gap-4 sm:gap-6 md:gap-8">
           {cards.map((c, i) => (
             <motion.div
               key={c.label}
-              initial={{ opacity: 0, x: i % 2 === 0 ? -80 : 80 }}
+              initial={{ opacity: 0, x: i % 2 === 0 ? -40 : 40 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true, amount: 0.25 }}
               transition={{ duration: 0.7, delay: i * 0.05 }}
-              whileHover={{ y: -8 }}
-              className="group relative overflow-hidden rounded-3xl border-2"
+              whileHover={{ y: -6 }}
+              className="group relative overflow-hidden rounded-2xl sm:rounded-3xl border-2"
               style={{
                 borderColor: `${c.color}aa`,
                 boxShadow: `0 0 30px ${c.color}55, inset 0 0 30px ${c.color}11`,
                 background: "#0D1F3C",
               }}
             >
-              <div className="flex w-full items-center justify-center bg-[#0A1628] p-2">
+              <div className="flex w-full items-center justify-center bg-[#0A1628] p-1.5 sm:p-2">
                 <img
                   src={c.img}
                   alt={c.label}
                   loading="lazy"
-                  className="h-auto w-auto max-h-[220px] sm:max-h-[260px] max-w-full object-contain transition-transform duration-700 group-hover:scale-[1.03]"
+                  className="h-auto w-auto max-h-[110px] sm:max-h-[160px] md:max-h-[220px] max-w-full object-contain transition-transform duration-700 group-hover:scale-[1.03]"
                 />
               </div>
-              <div className="p-5 sm:p-6">
+              <div className="p-3 sm:p-5 md:p-6">
                 <h3
-                  className="text-xl sm:text-2xl md:text-3xl font-bold"
+                  className="text-sm sm:text-xl md:text-2xl font-bold"
                   style={{ color: c.color, textShadow: `0 0 12px ${c.color}aa` }}
                 >
                   {c.label}
                 </h3>
-                <p className="mt-2 text-sm sm:text-base text-secondary">{c.desc}</p>
+                <p className="mt-1 sm:mt-2 text-xs sm:text-sm md:text-base text-secondary">{c.desc}</p>
               </div>
               <div
                 className="pointer-events-none absolute inset-0 rounded-3xl opacity-0 transition-opacity duration-500 group-hover:opacity-100"
