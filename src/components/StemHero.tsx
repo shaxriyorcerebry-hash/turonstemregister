@@ -9,12 +9,9 @@ const letters = [
   { letter: "M", name: "Mathematics", sub: "Mantiq va raqamlar olamida", color: "#FF9100", Icon: Sigma },
 ];
 
-const stats = [
-  { num: "150+", label: "Ilmiy loyihalar", color: "#00E5FF" },
-  { num: "500+", label: "Bitiruvchilar", color: "#B24BF3" },
-  { num: "20+", label: "Xalqaro mukofotlar", color: "#00E676" },
-  { num: "95%", label: "Oliy ta'limga kirish", color: "#FF9100" },
-];
+const scrollToRegister = () => {
+  document.getElementById("register")?.scrollIntoView({ behavior: "smooth" });
+};
 
 export function StemHero() {
   return (
@@ -23,7 +20,7 @@ export function StemHero() {
         src={logoAsset.url}
         alt=""
         aria-hidden
-        className="absolute inset-0 h-full w-full object-cover"
+        className="absolute inset-0 h-full w-full object-contain md:object-cover object-center"
         style={{ opacity: 0.2, zIndex: 0 }}
       />
       <div className="absolute inset-0 z-0 bg-gradient-to-b from-[#0A1628]/60 via-[#0A1628]/40 to-[#0A1628]" />
@@ -132,28 +129,22 @@ export function StemHero() {
           </motion.div>
         </div>
 
-        <div className="grid grid-cols-2 gap-6 md:grid-cols-4">
-          {stats.map((s, i) => (
-            <motion.div
-              key={s.label}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.3 }}
-              transition={{ duration: 0.6, delay: i * 0.12 }}
-              className="text-center"
-            >
-              <div
-                className="text-3xl sm:text-4xl md:text-5xl font-black"
-                style={{ color: s.color, textShadow: `0 0 18px ${s.color}, 0 0 36px ${s.color}88` }}
-              >
-                {s.num}
-              </div>
-              <div className="mt-2 text-[10px] sm:text-xs md:text-sm uppercase tracking-wider text-secondary">
-                {s.label}
-              </div>
-            </motion.div>
-          ))}
-        </div>
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.3 }}
+          transition={{ duration: 0.6 }}
+          className="flex justify-center"
+        >
+          <button
+            type="button"
+            onClick={scrollToRegister}
+            className="btn-glow w-full sm:w-auto rounded-full px-8 sm:px-12 py-4 min-h-[52px] text-base sm:text-lg font-bold text-[#00E5FF] border-2 border-[#00E5FF] bg-[#0A1628]/80 backdrop-blur-sm transition-transform hover:scale-[1.04] active:scale-[0.97]"
+            style={{ textShadow: "0 0 12px rgba(0,229,255,0.8)" }}
+          >
+            Ro'yxatdan O'tish →
+          </button>
+        </motion.div>
       </div>
     </section>
   );
