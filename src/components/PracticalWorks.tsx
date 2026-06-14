@@ -66,7 +66,7 @@ export function PracticalWorks() {
                   src={c.img}
                   alt={c.label}
                   loading="lazy"
-                  className="h-auto w-auto max-h-[520px] max-w-full object-contain transition-transform duration-700 group-hover:scale-[1.03]"
+                  className="h-auto w-auto max-h-[220px] sm:max-h-[260px] max-w-full object-contain transition-transform duration-700 group-hover:scale-[1.03]"
                 />
               </div>
               <div className="p-5 sm:p-6">
