@@ -9,12 +9,9 @@ const letters = [
   { letter: "M", name: "Mathematics", sub: "Mantiq va raqamlar olamida", color: "#FF9100", Icon: Sigma },
 ];
 
-const stats = [
-  { num: "150+", label: "Ilmiy loyihalar", color: "#00E5FF" },
-  { num: "500+", label: "Bitiruvchilar", color: "#B24BF3" },
-  { num: "20+", label: "Xalqaro mukofotlar", color: "#00E676" },
-  { num: "95%", label: "Oliy ta'limga kirish", color: "#FF9100" },
-];
+const scrollToRegister = () => {
+  document.getElementById("register")?.scrollIntoView({ behavior: "smooth" });
+};
 
 export function StemHero() {
   return (
