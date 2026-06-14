@@ -20,7 +20,7 @@ export function StemHero() {
         src={logoAsset.url}
         alt=""
         aria-hidden
-        className="absolute inset-0 h-full w-full object-cover"
+        className="absolute inset-0 h-full w-full object-contain md:object-cover object-center"
         style={{ opacity: 0.2, zIndex: 0 }}
       />
       <div className="absolute inset-0 z-0 bg-gradient-to-b from-[#0A1628]/60 via-[#0A1628]/40 to-[#0A1628]" />
