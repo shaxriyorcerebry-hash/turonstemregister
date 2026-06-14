@@ -1,22 +1,25 @@
 import { motion } from "framer-motion";
+import scienceAsset from "@/assets/science.jpg.asset.json";
+import techAsset from "@/assets/tech.png.asset.json";
+import engineeringAsset from "@/assets/engineering.jpg.asset.json";
 
 const cards = [
   {
     label: "Ilmiy Tajribalar",
     desc: "Laboratoriya tajribalari va ilmiy kashfiyotlar",
-    img: "https://images.unsplash.com/photo-1532094349884-543559a8a6f5?w=800",
+    img: scienceAsset.url,
     color: "#00E5FF",
   },
   {
     label: "Texnologik Loyihalar",
     desc: "Dasturlash, robototexnika va AI loyihalari",
-    img: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800",
+    img: techAsset.url,
     color: "#B24BF3",
   },
   {
     label: "Muhandislik Konstruksiyalari",
     desc: "Ko'priklar, mexanizmlar va 3D modellar",
-    img: "https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=800",
+    img: engineeringAsset.url,
     color: "#00E676",
   },
   {
