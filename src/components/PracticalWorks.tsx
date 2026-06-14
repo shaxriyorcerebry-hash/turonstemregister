@@ -56,32 +56,27 @@ export function PracticalWorks() {
               whileHover={{ y: -8 }}
               className="group relative overflow-hidden rounded-3xl border-2"
               style={{
-                borderColor: `${c.color}66`,
-                boxShadow: `0 0 30px ${c.color}33`,
+                borderColor: `${c.color}aa`,
+                boxShadow: `0 0 30px ${c.color}55, inset 0 0 30px ${c.color}11`,
                 background: "#0D1F3C",
               }}
             >
-              <div className="aspect-[16/10] overflow-hidden">
+              <div className="flex w-full items-center justify-center bg-[#0A1628] p-2">
                 <img
                   src={c.img}
                   alt={c.label}
                   loading="lazy"
-                  className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  className="h-auto w-auto max-h-[520px] max-w-full object-contain transition-transform duration-700 group-hover:scale-[1.03]"
                 />
               </div>
-              <div
-                className="absolute inset-0 bg-gradient-to-t from-[#0A1628] via-[#0A1628]/60 to-transparent opacity-90"
-              />
-              <div className="absolute inset-x-0 bottom-0 p-6">
+              <div className="p-5 sm:p-6">
                 <h3
-                  className="text-2xl md:text-3xl font-bold"
+                  className="text-xl sm:text-2xl md:text-3xl font-bold"
                   style={{ color: c.color, textShadow: `0 0 12px ${c.color}aa` }}
                 >
                   {c.label}
                 </h3>
-                <p className="mt-2 max-h-0 overflow-hidden text-sm text-secondary opacity-0 transition-all duration-500 group-hover:max-h-24 group-hover:opacity-100">
-                  {c.desc}
-                </p>
+                <p className="mt-2 text-sm sm:text-base text-secondary">{c.desc}</p>
               </div>
               <div
                 className="pointer-events-none absolute inset-0 rounded-3xl opacity-0 transition-opacity duration-500 group-hover:opacity-100"
