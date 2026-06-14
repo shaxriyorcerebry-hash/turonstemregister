@@ -1,6 +1,5 @@
 import { motion } from "framer-motion";
 import { Atom, Cpu, Cog, Sigma } from "lucide-react";
-import logoAsset from "@/assets/turon-logo.png.asset.json";
 
 const letters = [
   { letter: "S", name: "Science", sub: "Tabiat sirlarini kashf et", color: "#00E5FF", Icon: Atom },
@@ -16,15 +15,6 @@ const scrollToRegister = () => {
 export function StemHero() {
   return (
     <section className="relative px-4 sm:px-6 pt-24 sm:pt-32 pb-16 sm:pb-24 md:pt-40 md:pb-28 overflow-hidden">
-      <img
-        src={logoAsset.url}
-        alt=""
-        aria-hidden
-        className="absolute inset-0 h-full w-full object-contain md:object-cover object-center"
-        style={{ opacity: 0.2, zIndex: 0 }}
-      />
-      <div className="absolute inset-0 z-0 bg-gradient-to-b from-[#0A1628]/60 via-[#0A1628]/40 to-[#0A1628]" />
-
       <div className="relative z-10 mx-auto max-w-6xl text-center">
         <motion.p
           initial={{ opacity: 0, y: -10 }}
@@ -35,7 +25,7 @@ export function StemHero() {
           STEM Maktabi
         </motion.p>
 
-        <div className="mb-12 sm:mb-16 grid grid-cols-2 gap-3 sm:gap-6 md:grid-cols-4 md:gap-8">
+        <div className="mb-10 sm:mb-12 grid grid-cols-2 gap-3 sm:gap-6 md:grid-cols-4 md:gap-8">
           {letters.map((l, i) => (
             <motion.div
               key={l.letter}
@@ -72,8 +62,25 @@ export function StemHero() {
           ))}
         </div>
 
+        {/* CTA button right under the STEM letters */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.9 }}
+          className="mb-12 sm:mb-16 flex justify-center"
+        >
+          <button
+            type="button"
+            onClick={scrollToRegister}
+            className="btn-glow w-full sm:w-auto rounded-full px-8 sm:px-12 py-4 min-h-[52px] text-base sm:text-lg font-bold text-[#00E5FF] border-2 border-[#00E5FF] bg-[#0A1628]/80 backdrop-blur-sm transition-transform hover:scale-[1.04] active:scale-[0.97]"
+            style={{ textShadow: "0 0 12px rgba(0,229,255,0.8)" }}
+          >
+            Ro'yxatdan O'tish →
+          </button>
+        </motion.div>
+
         {/* Two-column: STEM nima? + Cambridge */}
-        <div className="mb-12 sm:mb-16 grid gap-8 md:gap-10 md:grid-cols-2 text-left">
+        <div className="grid gap-8 md:gap-10 md:grid-cols-2 text-left">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -128,23 +135,6 @@ export function StemHero() {
             </div>
           </motion.div>
         </div>
-
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.3 }}
-          transition={{ duration: 0.6 }}
-          className="flex justify-center"
-        >
-          <button
-            type="button"
-            onClick={scrollToRegister}
-            className="btn-glow w-full sm:w-auto rounded-full px-8 sm:px-12 py-4 min-h-[52px] text-base sm:text-lg font-bold text-[#00E5FF] border-2 border-[#00E5FF] bg-[#0A1628]/80 backdrop-blur-sm transition-transform hover:scale-[1.04] active:scale-[0.97]"
-            style={{ textShadow: "0 0 12px rgba(0,229,255,0.8)" }}
-          >
-            Ro'yxatdan O'tish →
-          </button>
-        </motion.div>
       </div>
     </section>
   );
