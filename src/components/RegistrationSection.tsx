@@ -1,12 +1,27 @@
 import { motion, AnimatePresence } from "framer-motion";
 import { useState } from "react";
+import { supabase } from "@/integrations/supabase/client";
+import { toast } from "sonner";
 
 export function RegistrationSection() {
   const [form, setForm] = useState({ first: "", last: "", phone: "" });
   const [submitted, setSubmitted] = useState(false);
+  const [loading, setLoading] = useState(false);
 
-  const onSubmit = (e: React.FormEvent) => {
+  const onSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (loading) return;
+    setLoading(true);
+    const { error } = await supabase.from("registrations").insert({
+      first_name: form.first.trim(),
+      last_name: form.last.trim(),
+      phone: form.phone.trim(),
+    });
+    setLoading(false);
+    if (error) {
+      toast.error("Xatolik yuz berdi. Iltimos qayta urinib ko'ring.");
+      return;
+    }
     setSubmitted(true);
   };
 
