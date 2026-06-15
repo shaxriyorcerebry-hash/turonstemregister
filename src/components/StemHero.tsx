@@ -1,11 +1,32 @@
 import { motion } from "framer-motion";
-import { Atom, Cpu, Cog, Sigma } from "lucide-react";
+import { Atom, Cpu, Cog, Sigma, Lightbulb, Rocket, Users } from "lucide-react";
 
 const letters = [
   { letter: "S", name: "Science", sub: "Tabiat sirlarini kashf et", color: "#00E5FF", Icon: Atom },
   { letter: "T", name: "Technology", sub: "Kelajak texnologiyalarini yasat", color: "#B24BF3", Icon: Cpu },
   { letter: "E", name: "Engineering", sub: "Inshootlar va tizimlar qur", color: "#00E676", Icon: Cog },
   { letter: "M", name: "Mathematics", sub: "Mantiq va raqamlar olamida", color: "#FF9100", Icon: Sigma },
+];
+
+const infoCards = [
+  {
+    title: "Tanqidiy Fikrlash",
+    desc: "STEM ta'limi o'quvchilarda muammolarga ijodiy yondashuv va mantiqiy fikrlash ko'nikmalarini rivojlantiradi. Har bir savol yangi kashfiyotga eshik ochadi.",
+    color: "#00E5FF",
+    Icon: Lightbulb,
+  },
+  {
+    title: "Kelajak Kasblari",
+    desc: "Dunyodagi eng talab yuqori kasblarning 80% dan ko'prog'i STEM sohalari bilan bog'liq. Dasturchi, muhandis, data scientist, biotexnolog — bular kelajak kasblari.",
+    color: "#B24BF3",
+    Icon: Rocket,
+  },
+  {
+    title: "Jamoa Ishlash",
+    desc: "STEM loyihalari doimo jamoa bo'lib ishlashni talab qiladi. O'quvchilar birgalikda loyiha yaratib, muloqot va hamkorlik ko'nikmalarini oshiradilar.",
+    color: "#00E676",
+    Icon: Users,
+  },
 ];
 
 const scrollToRegister = () => {
@@ -128,6 +149,44 @@ export function StemHero() {
               </p>
             </div>
           </motion.div>
+        </div>
+
+        {/* 3 info cards below STEM nima / Cambridge */}
+        <div className="mt-10 sm:mt-14 grid gap-6 sm:gap-8 md:grid-cols-3 text-left">
+          {infoCards.map((card, i) => (
+            <motion.div
+              key={card.title}
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.2 }}
+              transition={{ duration: 0.7, delay: i * 0.12 }}
+              className="rounded-2xl border p-6 sm:p-7 backdrop-blur-sm"
+              style={{
+                background: "linear-gradient(160deg, rgba(13,31,60,0.9), rgba(10,22,40,0.9))",
+                borderColor: `${card.color}44`,
+                boxShadow: `0 0 20px ${card.color}22, inset 0 0 24px ${card.color}08`,
+              }}
+            >
+              <div
+                className="mb-4 inline-flex items-center justify-center rounded-2xl p-3"
+                style={{
+                  background: `${card.color}15`,
+                  boxShadow: `0 0 18px ${card.color}30`,
+                }}
+              >
+                <card.Icon className="h-6 w-6 sm:h-7 sm:w-7" style={{ color: card.color }} />
+              </div>
+              <h3
+                className="mb-3 text-lg sm:text-xl md:text-2xl font-bold"
+                style={{ color: card.color }}
+              >
+                {card.title}
+              </h3>
+              <p className="text-sm sm:text-base leading-relaxed text-secondary">
+                {card.desc}
+              </p>
+            </motion.div>
+          ))}
         </div>
       </div>
     </section>
