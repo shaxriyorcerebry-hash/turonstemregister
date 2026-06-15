@@ -105,10 +105,11 @@ export function RegistrationSection() {
                 />
                 <button
                   type="submit"
-                  className="btn-glow mt-2 w-full rounded-full py-4 min-h-[52px] text-base sm:text-lg font-bold text-[#0A1628] transition-transform hover:scale-[1.02] active:scale-[0.98]"
+                  disabled={loading}
+                  className="btn-glow mt-2 w-full rounded-full py-4 min-h-[52px] text-base sm:text-lg font-bold text-[#0A1628] transition-transform hover:scale-[1.02] active:scale-[0.98] disabled:opacity-60 disabled:cursor-not-allowed"
                   style={{ background: "linear-gradient(135deg, #00E5FF, #90CAF9)" }}
                 >
-                  Ro'yxatdan O'tish →
+                  {loading ? "Yuborilmoqda..." : "Ro'yxatdan O'tish →"}
                 </button>
               </motion.form>
             )}
