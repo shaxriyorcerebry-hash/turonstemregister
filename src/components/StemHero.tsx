@@ -32,9 +32,7 @@ export function StemHero() {
               initial={{ opacity: 0, y: -120, rotate: -10 }}
               animate={{ opacity: 1, y: 0, rotate: 0 }}
               transition={{ delay: 0.2 + i * 0.18, type: "spring", stiffness: 140, damping: 12 }}
-              whileHover={{ scale: 1.06, y: -6 }}
-              whileTap={{ scale: 0.98 }}
-              className="group relative cursor-pointer rounded-2xl sm:rounded-3xl border p-4 sm:p-6 md:p-8 backdrop-blur-sm transition-all active:scale-95"
+              className="relative rounded-2xl sm:rounded-3xl border p-4 sm:p-6 md:p-8 backdrop-blur-sm"
               style={{
                 background: "linear-gradient(160deg, rgba(13,31,60,0.95), rgba(10,22,40,0.95))",
                 borderColor: `${l.color}55`,
@@ -42,12 +40,8 @@ export function StemHero() {
               }}
             >
               <div
-                className="absolute inset-0 rounded-2xl sm:rounded-3xl opacity-0 transition-opacity duration-500 group-hover:opacity-100 group-active:opacity-100"
-                style={{ boxShadow: `0 0 50px ${l.color}, inset 0 0 40px ${l.color}33` }}
-              />
-              <div
                 className="relative text-[64px] sm:text-[96px] md:text-[128px] font-black leading-none"
-                style={{ color: l.color, textShadow: `0 0 24px ${l.color}, 0 0 48px ${l.color}88` }}
+                style={{ color: l.color }}
               >
                 {l.letter}
               </div>
@@ -56,7 +50,7 @@ export function StemHero() {
               </div>
               <div className="relative mt-2 min-h-[2.5rem] text-xs sm:text-sm text-secondary">{l.sub}</div>
               <div className="relative mt-3 sm:mt-4 flex justify-center">
-                <l.Icon className="h-6 w-6 sm:h-8 sm:w-8" style={{ color: l.color, filter: `drop-shadow(0 0 8px ${l.color})` }} />
+                <l.Icon className="h-6 w-6 sm:h-8 sm:w-8" style={{ color: l.color }} />
               </div>
             </motion.div>
           ))}

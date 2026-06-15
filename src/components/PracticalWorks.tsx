@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
-import scienceAsset from "@/assets/science.jpg.asset.json";
-import techAsset from "@/assets/tech.png.asset.json";
-import engineeringAsset from "@/assets/engineering.jpg.asset.json";
+import scienceAsset from "@/assets/science-new.jpg.asset.json";
+import techAsset from "@/assets/tech-new.png.asset.json";
+import engineeringAsset from "@/assets/engineering-new.jpg.asset.json";
 
 const cards = [
   {
@@ -53,8 +53,7 @@ export function PracticalWorks() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true, amount: 0.25 }}
               transition={{ duration: 0.7, delay: i * 0.05 }}
-              whileHover={{ y: -6 }}
-              className="group relative overflow-hidden rounded-2xl sm:rounded-3xl border-2"
+              className="relative overflow-hidden rounded-2xl sm:rounded-3xl border-2"
               style={{
                 borderColor: `${c.color}aa`,
                 boxShadow: `0 0 30px ${c.color}55, inset 0 0 30px ${c.color}11`,
@@ -66,7 +65,7 @@ export function PracticalWorks() {
                   src={c.img}
                   alt={c.label}
                   loading="lazy"
-                  className="h-auto w-auto max-h-[110px] sm:max-h-[160px] md:max-h-[220px] max-w-full object-contain transition-transform duration-700 group-hover:scale-[1.03]"
+                  className="h-auto w-auto max-h-[110px] sm:max-h-[160px] md:max-h-[220px] max-w-full object-contain"
                 />
               </div>
               <div className="p-3 sm:p-5 md:p-6">
@@ -78,10 +77,6 @@ export function PracticalWorks() {
                 </h3>
                 <p className="mt-1 sm:mt-2 text-xs sm:text-sm md:text-base text-secondary">{c.desc}</p>
               </div>
-              <div
-                className="pointer-events-none absolute inset-0 rounded-3xl opacity-0 transition-opacity duration-500 group-hover:opacity-100"
-                style={{ boxShadow: `inset 0 0 60px ${c.color}55` }}
-              />
             </motion.div>
           ))}
         </div>
